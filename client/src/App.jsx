@@ -9,7 +9,7 @@ import { control } from "./Redux/slice";
 function App() {
   const dispatch=useDispatch();
   const profile=useSelector(state=>state.main.profile);
-  const backendurl="http://localhost:9000"
+  const backendurl="https://btech-final-year-project-ai-disease-088n.onrender.com"
   const Fetch=async()=>{
       try {
         const res=await axios.get(backendurl+"/api/auth/getprofile",{
