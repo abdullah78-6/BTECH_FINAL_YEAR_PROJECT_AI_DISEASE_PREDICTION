@@ -10,7 +10,7 @@ const Predictdisease=async(req,res)=>{
     // Give a Disease prediction  In just 3 to 4 lines  also tell me how can we diagnosis 
     // ${prompt}`);
     // const airesult=response.response.text();
-    const response=await axios.post("http://127.0.0.1:8000/predict",{symptoms:symptom});
+    const response=await axios.post("https://btech-final-year-project-ai-disease-nwk5.onrender.com/predict",{symptoms:symptom});
     const airesult=response.data;
     console.log(airesult)
     return res.json({status:true,result:airesult});
@@ -27,7 +27,7 @@ const Heartdisease=async(req,res)=>{
     try {
         const heartData=req.body;
         console.log(heartData);
-    const response=await axios.post("http://127.0.0.1:8000/heart-predict",heartData);
+    const response=await axios.post("https://btech-final-year-project-ai-disease-nwk5.onrender.com/heart-predict",heartData);
     const airesult=response.data;
     console.log(airesult)
     return res.json({status:true,result:airesult});
