@@ -73,6 +73,7 @@ const Logout=async(req,res)=>{
         res.clearCookie("token",{
         httpOnly:true,
         // secure: process.env.NODE_ENV === "production",
+            secure:true,
         sameSite:"none"//strict for local server
     });
     return res.json({status:true,message:"Logged Out "})
